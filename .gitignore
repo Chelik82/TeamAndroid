@@ -1,0 +1,17 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+app/build
+*.cmd
+*.log
+cmp.ps1
+cmp_out.txt
+teamandroid_repo.zip
+repo_extract/
